@@ -1,2 +1,2 @@
-p2p-terminal-messenger-architecturego.md
-p2p-terminal-messenger-architecture.md
+*.md
+!README.md
